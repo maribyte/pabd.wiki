@@ -40,7 +40,7 @@ Sunt necesare conexiuni la repo principal si la repo personal
 8) Actualizare de pe repo principal!
 `git pull master master`
 
-...rezolvare conflicte daca e cazul - vezi pagina corespunzatoare...
+...rezolvare conflicte daca e cazul - vezi [pagina corespunzatoare](https://github.com/UAB2015/pabd/wiki/Rezolvarea-conflictelor)...
 
 9) Update cod pe repo online personal 
 `git push origin master`
